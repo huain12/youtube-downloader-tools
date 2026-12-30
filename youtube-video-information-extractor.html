@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Video Information Extractor — Free Online | VidScope</title>
+<meta name="description" content="Paste any YouTube video link to see its title, channel, thumbnail and an official embedded preview — free, no sign-up, nothing to install.">
+<meta name="keywords" content="youtube video information extractor, youtube video info, youtube title finder, youtube thumbnail viewer, video details extractor">
+<link rel="canonical" href="https://huain12.github.io/youtube-downloader-tools/youtube-video-information-extractor.html">
+<meta name="theme-color" content="#07182b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VidScope">
+<meta property="og:title" content="YouTube Video Information Extractor — Free Online | VidScope">
+<meta property="og:description" content="Paste any YouTube video link to see its title, channel, thumbnail and an official embedded preview — free, no sign-up, nothing to install.">
+<meta property="og:url" content="https://huain12.github.io/youtube-downloader-tools/youtube-video-information-extractor.html">
+<meta property="og:image" content="https://huain12.github.io/youtube-downloader-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YouTube Video Information Extractor — Free Online | VidScope">
+<meta name="twitter:description" content="Paste any YouTube video link to see its title, channel, thumbnail and an official embedded preview — free, no sign-up, nothing to install.">
+<meta name="twitter:image" content="https://huain12.github.io/youtube-downloader-tools/og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "YouTube Video Information Extractor", "url": "https://huain12.github.io/youtube-downloader-tools/youtube-video-information-extractor.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Paste any YouTube video link to see its title, channel, thumbnail and an official embedded preview \u2014 free, no sign-up, nothing to install."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does this download the video?", "acceptedAnswer": {"@type": "Answer", "text": "No. VidScope never downloads, converts or stores YouTube videos. It only reads public metadata and shows YouTube's own embedded player, which is the way YouTube intends videos to be shared. To watch offline, use YouTube's own download button in the official app where available."}}, {"@type": "Question", "name": "Why did extraction fail for my link?", "acceptedAnswer": {"@type": "Answer", "text": "Private videos, deleted videos and some age-restricted or region-blocked videos do not return oEmbed data. Check the link opens in a private browser window; if it does not, the metadata will not be available either."}}, {"@type": "Question", "name": "Where does the information come from?", "acceptedAnswer": {"@type": "Answer", "text": "From YouTube's public oEmbed record for that video, fetched through the noembed service. The title and channel name are exactly what YouTube publishes \u2014 we do not edit or cache them."}}, {"@type": "Question", "name": "Can I use the thumbnail?", "acceptedAnswer": {"@type": "Answer", "text": "The thumbnail belongs to the video's creator. Viewing it here is fine; reusing it commercially needs the creator's permission."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/youtube-downloader-tools/"}, {"@type": "ListItem", "position": 2, "name": "YouTube Video Information Extractor", "item": "https://huain12.github.io/youtube-downloader-tools/youtube-video-information-extractor.html"}]}]</script>
+</head>
+<body data-tool="youtube-video-information-extractor">
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#0fb5a8" stroke-width="3.5"/><circle cx="24" cy="24" r="12.5" fill="none" stroke="#3fd6c9" stroke-width="2.5" opacity=".65"/><path d="M20 16.5v15l13-7.5z" fill="#ffffff"/></svg><span>VidScope<small>YouTube info &amp; embed tools</small></span></a>
+<nav class="main" aria-label="Main">
+<a href="index.html">Home</a><a href="youtube-video-information-extractor.html">Video Info Extractor</a><a href="youtube-video-id-finder.html">Video ID Finder</a><a href="youtube-channel-id-finder.html">Channel ID Finder</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+<button id="themeBtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</nav></div></header>
+
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a> › <span aria-current="page">Video Info Extractor</span></nav>
+<main class="wrap">
+<h1 class="page">YouTube Video Information Extractor</h1>
+<p class="lede">Paste any YouTube video link to see its title, channel, thumbnail and an official embedded preview — free, no sign-up, nothing to install.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+
+<div class="panel">
+<label for="in">YouTube video link</label>
+<div class="inrow"><input type="url" id="in" placeholder="https://www.youtube.com/watch?v=… or youtu.be/…" autocomplete="off">
+<button class="btn" id="go" type="button">Extract info</button></div>
+<p class="hint">Watch, Shorts, live and youtu.be links all work. Metadata comes from YouTube's public oEmbed record.</p>
+<div class="err" id="err"></div>
+<div class="result" id="res">
+<dl class="kv">
+<dt>Title</dt><dd id="rTitle" style="font-weight:700"></dd>
+<dt>Channel</dt><dd id="rAuthor"></dd>
+<dt>Video ID</dt><dd><code class="id" id="rId"></code></dd>
+<dt>Watch on YouTube</dt><dd id="rWatch"></dd>
+</dl>
+<img class="thumb" id="rThumb" alt="Video thumbnail">
+<div class="embedbox"><iframe id="rEmbed" title="YouTube video player" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<div class="copyrow">
+<button class="btn ghost" type="button" id="copyId">Copy video ID</button>
+<button class="btn ghost" type="button" id="copyTitle">Copy title</button>
+<a class="btn" id="openYt" target="_blank" rel="noopener" style="text-decoration:none">Open on YouTube ↗</a>
+</div></div></div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var $=function(i){return document.getElementById(i);},cur=null;
+ function run(){
+  var id=VidScope.parseVideoId($('in').value),err=$('err');
+  err.style.display='none';$('res').classList.remove('show');
+  if(!id){err.textContent='That does not look like a YouTube video link. Paste a watch, Shorts, live or youtu.be URL.';err.style.display='block';return;}
+  $('go').textContent='Extracting…';$('go').disabled=true;
+  fetch(VidScope.oembedUrl(id)).then(function(r){return r.json();}).then(function(d){
+   $('go').textContent='Extract info';$('go').disabled=false;
+   if(!d||d.error||!d.title){err.textContent='YouTube returned no public metadata for this video. It may be private, deleted, age-restricted or region-blocked.';err.style.display='block';return;}
+   cur={id:id,title:d.title};
+   $('rTitle').textContent=d.title;
+   $('rAuthor').innerHTML='';
+   var a=document.createElement('a');a.href=d.author_url;a.target='_blank';a.rel='noopener';a.textContent=d.author_name;
+   $('rAuthor').appendChild(a);
+   $('rId').textContent=id;
+   $('rWatch').innerHTML='<a href="'+VidScope.watchUrl(id)+'" target="_blank" rel="noopener">'+VidScope.watchUrl(id)+'</a>';
+   $('rThumb').src=d.thumbnail_url||('https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
+   $('rEmbed').src='https://www.youtube-nocookie.com/embed/'+id+'?rel=0';
+   $('openYt').href=VidScope.watchUrl(id);
+   $('res').classList.add('show');
+  }).catch(function(){
+   $('go').textContent='Extract info';$('go').disabled=false;
+   err.textContent='Could not reach the metadata service. Check your connection and try again.';err.style.display='block';});
+ }
+ $('go').addEventListener('click',run);
+ $('in').addEventListener('keydown',function(e){if(e.key==='Enter')run();});
+ $('copyId').addEventListener('click',function(){if(cur)copyText(cur.id,this);});
+ $('copyTitle').addEventListener('click',function(){if(cur)copyText(cur.title,this);});
+});
+</script>
+
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>How it works</h2>
+<p>Drop in a watch link, a Shorts link or a youtu.be link and VidScope reads the video's public oEmbed record: the exact title, the channel that published it, and the thumbnail YouTube serves for embeds. You also get an official embedded player preview and a link straight to the video on YouTube.</p>
+<ol class="steps"><li>Copy the video link from YouTube — watch, Shorts, live and youtu.be links all work.</li><li>Paste it above and press Extract. We ask YouTube's public oEmbed endpoint (via noembed) for the video's metadata.</li><li>Read the title, channel and thumbnail, preview the video in the embedded player, or open it on YouTube.</li></ol>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>Does this download the video?</summary><p>No. VidScope never downloads, converts or stores YouTube videos. It only reads public metadata and shows YouTube's own embedded player, which is the way YouTube intends videos to be shared. To watch offline, use YouTube's own download button in the official app where available.</p></details><details class="faq"><summary>Why did extraction fail for my link?</summary><p>Private videos, deleted videos and some age-restricted or region-blocked videos do not return oEmbed data. Check the link opens in a private browser window; if it does not, the metadata will not be available either.</p></details><details class="faq"><summary>Where does the information come from?</summary><p>From YouTube's public oEmbed record for that video, fetched through the noembed service. The title and channel name are exactly what YouTube publishes — we do not edit or cache them.</p></details><details class="faq"><summary>Can I use the thumbnail?</summary><p>The thumbnail belongs to the video's creator. Viewing it here is fine; reusing it commercially needs the creator's permission.</p></details>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Try the other VidScope tools</h2>
+<div class="chips"><a href="youtube-video-id-finder.html">Video ID Finder</a><a href="youtube-channel-id-finder.html">Channel ID Finder</a><a href="youtube-playlist-information-extractor.html">Playlist Info Extractor</a><a href="youtube-embed-code-generator.html">Embed Code Generator</a></div>
+<div class="chips">
+<a href="https://huain12.github.io/youtube-tools/">YouTube Tools ↗</a>
+<a href="https://huain12.github.io/mp3-tools/">MP3 Tools ↗</a>
+<a href="https://huain12.github.io/mp4-tools/">MP4 Tools ↗</a>
+</div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><h4>VidScope</h4><p style="margin:0;font-size:.93rem">Free tools to inspect YouTube videos, channels and playlists, and to build clean embed code. We never download or convert videos — everything here uses YouTube's own public metadata and official player.</p></div>
+<div><h4>Tools</h4><ul><li><a href="youtube-video-information-extractor.html">YouTube Video Information Extractor</a></li><li><a href="youtube-video-id-finder.html">YouTube Video ID Finder</a></li><li><a href="youtube-channel-id-finder.html">YouTube Channel ID Finder</a></li><li><a href="youtube-playlist-information-extractor.html">YouTube Playlist Information Extractor</a></li><li><a href="youtube-embed-code-generator.html">YouTube Embed Code Generator</a></li></ul></div>
+<div><h4>More free tools</h4><ul>
+<li><a href="https://huain12.github.io/youtube-tools/">YouTube Tools</a></li>
+<li><a href="https://huain12.github.io/mp3-tools/">MP3 Tools</a></li>
+<li><a href="https://huain12.github.io/mp4-tools/">MP4 Tools</a></li>
+</ul></div>
+<div><h4>Site</h4><ul>
+<li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li>
+</ul></div>
+</div>
+<div class="fbottom"><span>© 2026 VidScope. Not affiliated with YouTube or Google.</span><span>YouTube is a trademark of Google LLC.</span></div>
+</div></footer>
+<script src="assets/tools.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/ads.js"></script>
+</body>
+</html>

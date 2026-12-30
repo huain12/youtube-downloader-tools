@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Channel ID Finder — Free Online | VidScope</title>
+<meta name="description" content="Turn a YouTube channel URL, @handle or video link into the channel&#x27;s real UC channel ID, with an honest explanation of handles versus IDs.">
+<meta name="keywords" content="youtube channel id finder, find channel id, youtube handle to channel id, channel id extractor">
+<link rel="canonical" href="https://huain12.github.io/youtube-downloader-tools/youtube-channel-id-finder.html">
+<meta name="theme-color" content="#07182b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VidScope">
+<meta property="og:title" content="YouTube Channel ID Finder — Free Online | VidScope">
+<meta property="og:description" content="Turn a YouTube channel URL, @handle or video link into the channel&#x27;s real UC channel ID, with an honest explanation of handles versus IDs.">
+<meta property="og:url" content="https://huain12.github.io/youtube-downloader-tools/youtube-channel-id-finder.html">
+<meta property="og:image" content="https://huain12.github.io/youtube-downloader-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YouTube Channel ID Finder — Free Online | VidScope">
+<meta name="twitter:description" content="Turn a YouTube channel URL, @handle or video link into the channel&#x27;s real UC channel ID, with an honest explanation of handles versus IDs.">
+<meta name="twitter:image" content="https://huain12.github.io/youtube-downloader-tools/og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "YouTube Channel ID Finder", "url": "https://huain12.github.io/youtube-downloader-tools/youtube-channel-id-finder.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Turn a YouTube channel URL, @handle or video link into the channel's real UC channel ID, with an honest explanation of handles versus IDs."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between a handle and a channel ID?", "acceptedAnswer": {"@type": "Answer", "text": "A handle (@name) is a changeable public nickname. A channel ID (UC followed by 22 characters) never changes and is what the YouTube API, RSS feeds and most third-party tools require."}}, {"@type": "Question", "name": "Why can't a handle alone give me the ID instantly?", "acceptedAnswer": {"@type": "Answer", "text": "YouTube does not publish a public handle-to-ID lookup that a static web page can call without an API key. Rather than guess, we tell you honestly: paste any video from the channel and we resolve the real ID from its oEmbed record, or open the channel page and copy the /channel/UC\u2026 URL if YouTube shows it."}}, {"@type": "Question", "name": "What can I do with a channel ID?", "acceptedAnswer": {"@type": "Answer", "text": "Build the channel's RSS feed (youtube.com/feeds/videos.xml?channel_id=UC\u2026), use API endpoints, and identify the channel unambiguously even if its name or handle changes. We generate the RSS link for you when an ID is found."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/youtube-downloader-tools/"}, {"@type": "ListItem", "position": 2, "name": "YouTube Channel ID Finder", "item": "https://huain12.github.io/youtube-downloader-tools/youtube-channel-id-finder.html"}]}]</script>
+</head>
+<body data-tool="youtube-channel-id-finder">
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#0fb5a8" stroke-width="3.5"/><circle cx="24" cy="24" r="12.5" fill="none" stroke="#3fd6c9" stroke-width="2.5" opacity=".65"/><path d="M20 16.5v15l13-7.5z" fill="#ffffff"/></svg><span>VidScope<small>YouTube info &amp; embed tools</small></span></a>
+<nav class="main" aria-label="Main">
+<a href="index.html">Home</a><a href="youtube-video-information-extractor.html">Video Info Extractor</a><a href="youtube-video-id-finder.html">Video ID Finder</a><a href="youtube-channel-id-finder.html">Channel ID Finder</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+<button id="themeBtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</nav></div></header>
+
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a> › <span aria-current="page">Channel ID Finder</span></nav>
+<main class="wrap">
+<h1 class="page">YouTube Channel ID Finder</h1>
+<p class="lede">Turn a YouTube channel URL, @handle or video link into the channel's real UC channel ID, with an honest explanation of handles versus IDs.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+
+<div class="panel">
+<label for="in">Channel URL, @handle, or a video link from the channel</label>
+<div class="inrow"><input type="url" id="in" placeholder="youtube.com/@handle, youtube.com/channel/UC…, or a video link" autocomplete="off">
+<button class="btn" id="go" type="button">Find channel ID</button></div>
+<p class="hint">Tip: a video link gives the most reliable result — we resolve the real UC… ID from YouTube's oEmbed record.</p>
+<div class="err" id="err"></div>
+<div class="result" id="res"></div>
+</div>
+<div class="note"><strong>Handle vs channel ID, honestly:</strong> a handle (@name) is a changeable nickname; the channel ID (UC + 22 characters) is permanent and is what APIs and RSS feeds need. YouTube offers no public handle-to-ID lookup a web page can call without an API key, so tools that promise one instantly are guessing or scraping. We do it the verifiable way: from a /channel/UC… URL directly, or from any video on the channel via its public oEmbed record.</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var $=function(i){return document.getElementById(i);};
+ function showId(id,extra){
+  var rss='https://www.youtube.com/feeds/videos.xml?channel_id='+id;
+  $('res').innerHTML='<p style="margin:0 0 6px;color:var(--mut);font-weight:700;font-size:.9rem">CHANNEL ID</p>'
+   +'<code class="id">'+id+'</code>'+(extra||'')
+   +'<dl class="kv"><dt>Channel URL</dt><dd><a href="'+VidScope.channelUrl(id)+'" target="_blank" rel="noopener">'+VidScope.channelUrl(id)+'</a></dd>'
+   +'<dt>RSS feed</dt><dd>'+rss+'</dd></dl>'
+   +'<div class="copyrow"><button class="btn ghost" type="button" id="cId">Copy channel ID</button>'
+   +'<button class="btn ghost" type="button" id="cRss">Copy RSS feed URL</button></div>';
+  $('res').classList.add('show');
+  $('cId').addEventListener('click',function(){copyText(id,this);});
+  $('cRss').addEventListener('click',function(){copyText(rss,this);});
+ }
+ function run(){
+  var p=VidScope.parseChannel($('in').value),err=$('err');
+  err.style.display='none';$('res').classList.remove('show');$('res').innerHTML='';
+  if(!p){err.textContent='We could not recognise that. Paste a channel URL, an @handle, a UC… channel ID, or any video link from the channel.';err.style.display='block';return;}
+  if(p.type==='id'){showId(p.id);return;}
+  if(p.type==='handle'||p.type==='legacy'){
+   var label=p.type==='handle'?p.handle:('/'+p.kind+'/'+p.name);
+   var url='https://www.youtube.com/'+(p.type==='handle'?p.handle:p.kind+'/'+p.name);
+   $('res').innerHTML='<p style="margin:0 0 6px;color:var(--mut);font-weight:700;font-size:.9rem">'
+    +(p.type==='handle'?'HANDLE':'LEGACY URL NAME')+'</p><code class="id">'+label+'</code>'
+    +'<p>This identifies the channel publicly, but it is <strong>not</strong> the permanent UC… channel ID, and YouTube does not expose a direct conversion. To get the real ID, paste <strong>any video link from this channel</strong> above — we will resolve it from the video\'s oEmbed record — or open the channel and copy its /channel/UC… URL if shown.</p>'
+    +'<div class="copyrow"><a class="btn" style="text-decoration:none" href="'+url+'" target="_blank" rel="noopener">Open channel on YouTube ↗</a></div>';
+   $('res').classList.add('show');return;
+  }
+  if(p.type==='video'){
+   $('go').textContent='Looking up…';$('go').disabled=true;
+   fetch(VidScope.oembedUrl(p.videoId)).then(function(r){return r.json();}).then(function(d){
+    $('go').textContent='Find channel ID';$('go').disabled=false;
+    if(!d||!d.author_url){err.textContent='YouTube returned no public metadata for that video (it may be private or deleted), so the channel could not be resolved.';err.style.display='block';return;}
+    var ch=VidScope.parseChannel(d.author_url);
+    if(ch&&ch.type==='id'){
+     showId(ch.id,'<p style="margin:12px 0 0">Channel: <strong></strong></p>');
+     $('res').querySelector('strong').textContent=d.author_name;
+    }else{
+     $('res').innerHTML='<p>Channel: <strong></strong></p><p>Its public URL is <a target="_blank" rel="noopener"></a>, which uses a handle rather than a UC… ID, so no permanent ID is exposed in the metadata.</p>';
+     $('res').querySelector('strong').textContent=d.author_name;
+     var a=$('res').querySelector('a');a.href=d.author_url;a.textContent=d.author_url;
+     $('res').classList.add('show');
+    }
+   }).catch(function(){$('go').textContent='Find channel ID';$('go').disabled=false;
+    err.textContent='Could not reach the metadata service. Check your connection and try again.';err.style.display='block';});
+  }
+ }
+ $('go').addEventListener('click',run);
+ $('in').addEventListener('keydown',function(e){if(e.key==='Enter')run();});
+});
+</script>
+
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>How it works</h2>
+<p>A channel's @handle is its public nickname; its channel ID — the long code starting with UC — is the permanent identifier APIs and RSS feeds actually want. Paste a channel URL and we extract whichever identifier it contains. Paste a video link and we look up the publishing channel through YouTube's oEmbed record to get its real channel ID.</p>
+<ol class="steps"><li>Paste a channel URL (youtube.com/channel/UC…, youtube.com/@handle), a bare @handle, or any video link from that channel.</li><li>Press Find. Channel URLs are parsed instantly; video links are resolved through the public oEmbed record.</li><li>Copy the channel ID when we can confirm it — and read the note below when only a handle is available.</li></ol>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>What is the difference between a handle and a channel ID?</summary><p>A handle (@name) is a changeable public nickname. A channel ID (UC followed by 22 characters) never changes and is what the YouTube API, RSS feeds and most third-party tools require.</p></details><details class="faq"><summary>Why can't a handle alone give me the ID instantly?</summary><p>YouTube does not publish a public handle-to-ID lookup that a static web page can call without an API key. Rather than guess, we tell you honestly: paste any video from the channel and we resolve the real ID from its oEmbed record, or open the channel page and copy the /channel/UC… URL if YouTube shows it.</p></details><details class="faq"><summary>What can I do with a channel ID?</summary><p>Build the channel's RSS feed (youtube.com/feeds/videos.xml?channel_id=UC…), use API endpoints, and identify the channel unambiguously even if its name or handle changes. We generate the RSS link for you when an ID is found.</p></details>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Try the other VidScope tools</h2>
+<div class="chips"><a href="youtube-video-information-extractor.html">Video Info Extractor</a><a href="youtube-video-id-finder.html">Video ID Finder</a><a href="youtube-playlist-information-extractor.html">Playlist Info Extractor</a><a href="youtube-embed-code-generator.html">Embed Code Generator</a></div>
+<div class="chips">
+<a href="https://huain12.github.io/youtube-tools/">YouTube Tools ↗</a>
+<a href="https://huain12.github.io/mp3-tools/">MP3 Tools ↗</a>
+<a href="https://huain12.github.io/mp4-tools/">MP4 Tools ↗</a>
+</div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><h4>VidScope</h4><p style="margin:0;font-size:.93rem">Free tools to inspect YouTube videos, channels and playlists, and to build clean embed code. We never download or convert videos — everything here uses YouTube's own public metadata and official player.</p></div>
+<div><h4>Tools</h4><ul><li><a href="youtube-video-information-extractor.html">YouTube Video Information Extractor</a></li><li><a href="youtube-video-id-finder.html">YouTube Video ID Finder</a></li><li><a href="youtube-channel-id-finder.html">YouTube Channel ID Finder</a></li><li><a href="youtube-playlist-information-extractor.html">YouTube Playlist Information Extractor</a></li><li><a href="youtube-embed-code-generator.html">YouTube Embed Code Generator</a></li></ul></div>
+<div><h4>More free tools</h4><ul>
+<li><a href="https://huain12.github.io/youtube-tools/">YouTube Tools</a></li>
+<li><a href="https://huain12.github.io/mp3-tools/">MP3 Tools</a></li>
+<li><a href="https://huain12.github.io/mp4-tools/">MP4 Tools</a></li>
+</ul></div>
+<div><h4>Site</h4><ul>
+<li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li>
+</ul></div>
+</div>
+<div class="fbottom"><span>© 2026 VidScope. Not affiliated with YouTube or Google.</span><span>YouTube is a trademark of Google LLC.</span></div>
+</div></footer>
+<script src="assets/tools.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/ads.js"></script>
+</body>
+</html>

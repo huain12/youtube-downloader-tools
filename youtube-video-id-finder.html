@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Video ID Finder — Free Online | VidScope</title>
+<meta name="description" content="Find the 11-character video ID hidden inside any YouTube URL — watch, Shorts, live, embed and youtu.be links supported instantly in your browser.">
+<meta name="keywords" content="youtube video id finder, find youtube video id, youtube id extractor, video id from url">
+<link rel="canonical" href="https://huain12.github.io/youtube-downloader-tools/youtube-video-id-finder.html">
+<meta name="theme-color" content="#07182b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VidScope">
+<meta property="og:title" content="YouTube Video ID Finder — Free Online | VidScope">
+<meta property="og:description" content="Find the 11-character video ID hidden inside any YouTube URL — watch, Shorts, live, embed and youtu.be links supported instantly in your browser.">
+<meta property="og:url" content="https://huain12.github.io/youtube-downloader-tools/youtube-video-id-finder.html">
+<meta property="og:image" content="https://huain12.github.io/youtube-downloader-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YouTube Video ID Finder — Free Online | VidScope">
+<meta name="twitter:description" content="Find the 11-character video ID hidden inside any YouTube URL — watch, Shorts, live, embed and youtu.be links supported instantly in your browser.">
+<meta name="twitter:image" content="https://huain12.github.io/youtube-downloader-tools/og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "YouTube Video ID Finder", "url": "https://huain12.github.io/youtube-downloader-tools/youtube-video-id-finder.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Find the 11-character video ID hidden inside any YouTube URL \u2014 watch, Shorts, live, embed and youtu.be links supported instantly in your browser."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a YouTube video ID?", "acceptedAnswer": {"@type": "Answer", "text": "It is the unique 11-character code (letters, numbers, hyphens and underscores) that identifies one video, for example dQw4w9WgXcQ. It appears after v= in a watch URL or after the slash in a youtu.be link."}}, {"@type": "Question", "name": "Does it work with Shorts and livestreams?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shorts (/shorts/), live (/live/), embed (/embed/) and music.youtube.com links are all parsed, as is a bare ID pasted on its own."}}, {"@type": "Question", "name": "Is my link sent to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. This tool is pure JavaScript running on your device. You can disconnect from the internet and it still works."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/youtube-downloader-tools/"}, {"@type": "ListItem", "position": 2, "name": "YouTube Video ID Finder", "item": "https://huain12.github.io/youtube-downloader-tools/youtube-video-id-finder.html"}]}]</script>
+</head>
+<body data-tool="youtube-video-id-finder">
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#0fb5a8" stroke-width="3.5"/><circle cx="24" cy="24" r="12.5" fill="none" stroke="#3fd6c9" stroke-width="2.5" opacity=".65"/><path d="M20 16.5v15l13-7.5z" fill="#ffffff"/></svg><span>VidScope<small>YouTube info &amp; embed tools</small></span></a>
+<nav class="main" aria-label="Main">
+<a href="index.html">Home</a><a href="youtube-video-information-extractor.html">Video Info Extractor</a><a href="youtube-video-id-finder.html">Video ID Finder</a><a href="youtube-channel-id-finder.html">Channel ID Finder</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+<button id="themeBtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</nav></div></header>
+
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a> › <span aria-current="page">Video ID Finder</span></nav>
+<main class="wrap">
+<h1 class="page">YouTube Video ID Finder</h1>
+<p class="lede">Find the 11-character video ID hidden inside any YouTube URL — watch, Shorts, live, embed and youtu.be links supported instantly in your browser.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+
+<div class="panel">
+<label for="in">YouTube link or video ID</label>
+<div class="inrow"><input type="url" id="in" placeholder="https://www.youtube.com/shorts/… or youtu.be/…" autocomplete="off">
+<button class="btn" id="go" type="button">Find ID</button></div>
+<p class="hint">Runs 100% in your browser — your link is never sent anywhere.</p>
+<div class="err" id="err"></div>
+<div class="result" id="res">
+<p style="margin:0 0 6px;color:var(--mut);font-weight:700;font-size:.9rem">VIDEO ID</p>
+<code class="id" id="rId"></code>
+<dl class="kv">
+<dt>Watch URL</dt><dd id="rWatch"></dd>
+<dt>Embed URL</dt><dd id="rEmbed"></dd>
+<dt>Thumbnail</dt><dd id="rThumb"></dd>
+</dl>
+<img class="thumb" id="rImg" alt="Video thumbnail">
+<div class="copyrow">
+<button class="btn ghost" type="button" id="copyId">Copy ID</button>
+<button class="btn ghost" type="button" id="copyWatch">Copy watch URL</button>
+<button class="btn ghost" type="button" id="copyEmbed">Copy embed URL</button>
+</div></div></div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var $=function(i){return document.getElementById(i);},cur=null;
+ function run(){
+  var id=VidScope.parseVideoId($('in').value),err=$('err');
+  if(!id){err.textContent='No video ID found in that text. Paste a full YouTube link (watch, Shorts, live, embed or youtu.be) or the 11-character ID itself.';err.style.display='block';$('res').classList.remove('show');return;}
+  err.style.display='none';cur=id;
+  $('rId').textContent=id;
+  $('rWatch').textContent=VidScope.watchUrl(id);
+  $('rEmbed').textContent='https://www.youtube.com/embed/'+id;
+  $('rThumb').textContent='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
+  $('rImg').src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
+  $('res').classList.add('show');
+ }
+ $('go').addEventListener('click',run);
+ $('in').addEventListener('keydown',function(e){if(e.key==='Enter')run();});
+ $('copyId').addEventListener('click',function(){if(cur)copyText(cur,this);});
+ $('copyWatch').addEventListener('click',function(){if(cur)copyText(VidScope.watchUrl(cur),this);});
+ $('copyEmbed').addEventListener('click',function(){if(cur)copyText('https://www.youtube.com/embed/'+cur,this);});
+});
+</script>
+
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>How it works</h2>
+<p>Every YouTube video has an 11-character ID, and half the tools, embeds and API calls on the web ask for it. Paste any form of YouTube link — a normal watch URL, a Short, a livestream, an embed URL or a shortened youtu.be link — and this finder pulls the ID out cleanly, ready to copy.</p>
+<ol class="steps"><li>Paste the full YouTube link, however messy it is — extra parameters like timestamps and playlist tags are fine.</li><li>Press Find ID. The parsing happens entirely in your browser; nothing is sent anywhere.</li><li>Copy the 11-character ID, or use the ready-made watch, embed and thumbnail URLs we build from it.</li></ol>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>What is a YouTube video ID?</summary><p>It is the unique 11-character code (letters, numbers, hyphens and underscores) that identifies one video, for example dQw4w9WgXcQ. It appears after v= in a watch URL or after the slash in a youtu.be link.</p></details><details class="faq"><summary>Does it work with Shorts and livestreams?</summary><p>Yes. Shorts (/shorts/), live (/live/), embed (/embed/) and music.youtube.com links are all parsed, as is a bare ID pasted on its own.</p></details><details class="faq"><summary>Is my link sent to a server?</summary><p>No. This tool is pure JavaScript running on your device. You can disconnect from the internet and it still works.</p></details>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Try the other VidScope tools</h2>
+<div class="chips"><a href="youtube-video-information-extractor.html">Video Info Extractor</a><a href="youtube-channel-id-finder.html">Channel ID Finder</a><a href="youtube-playlist-information-extractor.html">Playlist Info Extractor</a><a href="youtube-embed-code-generator.html">Embed Code Generator</a></div>
+<div class="chips">
+<a href="https://huain12.github.io/youtube-tools/">YouTube Tools ↗</a>
+<a href="https://huain12.github.io/mp3-tools/">MP3 Tools ↗</a>
+<a href="https://huain12.github.io/mp4-tools/">MP4 Tools ↗</a>
+</div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><h4>VidScope</h4><p style="margin:0;font-size:.93rem">Free tools to inspect YouTube videos, channels and playlists, and to build clean embed code. We never download or convert videos — everything here uses YouTube's own public metadata and official player.</p></div>
+<div><h4>Tools</h4><ul><li><a href="youtube-video-information-extractor.html">YouTube Video Information Extractor</a></li><li><a href="youtube-video-id-finder.html">YouTube Video ID Finder</a></li><li><a href="youtube-channel-id-finder.html">YouTube Channel ID Finder</a></li><li><a href="youtube-playlist-information-extractor.html">YouTube Playlist Information Extractor</a></li><li><a href="youtube-embed-code-generator.html">YouTube Embed Code Generator</a></li></ul></div>
+<div><h4>More free tools</h4><ul>
+<li><a href="https://huain12.github.io/youtube-tools/">YouTube Tools</a></li>
+<li><a href="https://huain12.github.io/mp3-tools/">MP3 Tools</a></li>
+<li><a href="https://huain12.github.io/mp4-tools/">MP4 Tools</a></li>
+</ul></div>
+<div><h4>Site</h4><ul>
+<li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li>
+</ul></div>
+</div>
+<div class="fbottom"><span>© 2026 VidScope. Not affiliated with YouTube or Google.</span><span>YouTube is a trademark of Google LLC.</span></div>
+</div></footer>
+<script src="assets/tools.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/ads.js"></script>
+</body>
+</html>

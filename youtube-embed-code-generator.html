@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Embed Code Generator — Free Online | VidScope</title>
+<meta name="description" content="Generate clean, responsive YouTube embed iframe code with autoplay, start time, related-video and privacy-enhanced (youtube-nocookie) options.">
+<meta name="keywords" content="youtube embed code generator, youtube iframe generator, responsive youtube embed, youtube-nocookie embed">
+<link rel="canonical" href="https://huain12.github.io/youtube-downloader-tools/youtube-embed-code-generator.html">
+<meta name="theme-color" content="#07182b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VidScope">
+<meta property="og:title" content="YouTube Embed Code Generator — Free Online | VidScope">
+<meta property="og:description" content="Generate clean, responsive YouTube embed iframe code with autoplay, start time, related-video and privacy-enhanced (youtube-nocookie) options.">
+<meta property="og:url" content="https://huain12.github.io/youtube-downloader-tools/youtube-embed-code-generator.html">
+<meta property="og:image" content="https://huain12.github.io/youtube-downloader-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YouTube Embed Code Generator — Free Online | VidScope">
+<meta name="twitter:description" content="Generate clean, responsive YouTube embed iframe code with autoplay, start time, related-video and privacy-enhanced (youtube-nocookie) options.">
+<meta name="twitter:image" content="https://huain12.github.io/youtube-downloader-tools/og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "YouTube Embed Code Generator", "url": "https://huain12.github.io/youtube-downloader-tools/youtube-embed-code-generator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Generate clean, responsive YouTube embed iframe code with autoplay, start time, related-video and privacy-enhanced (youtube-nocookie) options."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is privacy-enhanced mode?", "acceptedAnswer": {"@type": "Answer", "text": "The player loads from youtube-nocookie.com instead of youtube.com, so YouTube does not set tracking cookies until the visitor actually plays the video. It is the better default for privacy-conscious sites and GDPR regions."}}, {"@type": "Question", "name": "Why doesn't autoplay start with sound?", "acceptedAnswer": {"@type": "Answer", "text": "Browsers block autoplay with sound. When autoplay is on, we add mute=1 so playback can actually start; visitors can unmute in the player. This is a browser policy, not a bug in the code."}}, {"@type": "Question", "name": "What does the related-videos option do?", "acceptedAnswer": {"@type": "Answer", "text": "With rel=0, the end screen suggests videos from the same channel instead of any channel. YouTube removed the option to hide related videos completely, so same-channel is the closest available setting."}}, {"@type": "Question", "name": "Is the embed responsive?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The generated code wraps the iframe in a 16:9 aspect-ratio container that scales to any screen width, from phones to desktops."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/youtube-downloader-tools/"}, {"@type": "ListItem", "position": 2, "name": "YouTube Embed Code Generator", "item": "https://huain12.github.io/youtube-downloader-tools/youtube-embed-code-generator.html"}]}]</script>
+</head>
+<body data-tool="youtube-embed-code-generator">
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#0fb5a8" stroke-width="3.5"/><circle cx="24" cy="24" r="12.5" fill="none" stroke="#3fd6c9" stroke-width="2.5" opacity=".65"/><path d="M20 16.5v15l13-7.5z" fill="#ffffff"/></svg><span>VidScope<small>YouTube info &amp; embed tools</small></span></a>
+<nav class="main" aria-label="Main">
+<a href="index.html">Home</a><a href="youtube-video-information-extractor.html">Video Info Extractor</a><a href="youtube-video-id-finder.html">Video ID Finder</a><a href="youtube-channel-id-finder.html">Channel ID Finder</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+<button id="themeBtn" type="button" aria-label="Toggle dark mode">☾ Dark</button>
+</nav></div></header>
+
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a> › <span aria-current="page">Embed Code Generator</span></nav>
+<main class="wrap">
+<h1 class="page">YouTube Embed Code Generator</h1>
+<p class="lede">Generate clean, responsive YouTube embed iframe code with autoplay, start time, related-video and privacy-enhanced (youtube-nocookie) options.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+
+<div class="panel">
+<label for="in">YouTube video link or ID</label>
+<div class="inrow"><input type="url" id="in" placeholder="https://www.youtube.com/watch?v=…" autocomplete="off">
+<button class="btn" id="go" type="button">Generate code</button></div>
+<div class="opts">
+<label class="opt"><input type="checkbox" id="oPrivacy" checked><span><b>Privacy-enhanced mode</b><span>Serve from youtube-nocookie.com; no tracking cookies until play.</span></span></label>
+<label class="opt"><input type="checkbox" id="oAutoplay"><span><b>Autoplay</b><span>Starts muted (browser policy); visitors can unmute.</span></span></label>
+<label class="opt"><input type="checkbox" id="oRel"><span><b>Related from any channel</b><span>Off = end screen stays with the same channel (rel=0).</span></span></label>
+<label class="opt"><span><b>Start at (seconds)</b><span>Leave 0 to start from the beginning.</span><br><input type="number" id="oStart" min="0" value="0"></span></label>
+</div>
+<div class="err" id="err"></div>
+<div class="result" id="res">
+<label for="code">Your embed code</label>
+<textarea class="code" id="code" readonly></textarea>
+<div class="copyrow"><button class="btn" type="button" id="copyCode">Copy embed code</button></div>
+<h2 style="margin-top:26px">Live preview</h2>
+<div class="embedbox"><iframe id="prev" title="YouTube video player preview" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+</div></div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var $=function(i){return document.getElementById(i);};
+ function opts(id){return {videoId:id,privacy:$('oPrivacy').checked,autoplay:$('oAutoplay').checked,
+   rel:$('oRel').checked,start:$('oStart').value};}
+ function run(){
+  var id=VidScope.parseVideoId($('in').value),err=$('err');
+  if(!id){err.textContent='Paste a valid YouTube video link or 11-character video ID first.';err.style.display='block';$('res').classList.remove('show');return;}
+  err.style.display='none';
+  $('code').value=VidScope.buildEmbed(opts(id));
+  $('prev').src=VidScope.embedSrc(opts(id));
+  $('res').classList.add('show');
+ }
+ $('go').addEventListener('click',run);
+ ['oPrivacy','oAutoplay','oRel','oStart'].forEach(function(i){
+   $(i).addEventListener('change',function(){if($('res').classList.contains('show'))run();});});
+ $('in').addEventListener('keydown',function(e){if(e.key==='Enter')run();});
+ $('copyCode').addEventListener('click',function(){copyText($('code').value,this);});
+});
+</script>
+
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>How it works</h2>
+<p>Paste a video link, choose how the player should behave, and copy production-ready iframe code. Turn on privacy-enhanced mode to serve the player from youtube-nocookie.com, set a start time for long videos, control autoplay, and decide whether related videos come from any channel or stay with the same channel. A live preview shows exactly what your visitors will see.</p>
+<ol class="steps"><li>Paste a YouTube video link or bare video ID.</li><li>Toggle autoplay, privacy mode and related videos; add a start time in seconds if needed.</li><li>Check the live preview, then copy the iframe code into your page, blog or CMS.</li></ol>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>What is privacy-enhanced mode?</summary><p>The player loads from youtube-nocookie.com instead of youtube.com, so YouTube does not set tracking cookies until the visitor actually plays the video. It is the better default for privacy-conscious sites and GDPR regions.</p></details><details class="faq"><summary>Why doesn't autoplay start with sound?</summary><p>Browsers block autoplay with sound. When autoplay is on, we add mute=1 so playback can actually start; visitors can unmute in the player. This is a browser policy, not a bug in the code.</p></details><details class="faq"><summary>What does the related-videos option do?</summary><p>With rel=0, the end screen suggests videos from the same channel instead of any channel. YouTube removed the option to hide related videos completely, so same-channel is the closest available setting.</p></details><details class="faq"><summary>Is the embed responsive?</summary><p>Yes. The generated code wraps the iframe in a 16:9 aspect-ratio container that scales to any screen width, from phones to desktops.</p></details>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Try the other VidScope tools</h2>
+<div class="chips"><a href="youtube-video-information-extractor.html">Video Info Extractor</a><a href="youtube-video-id-finder.html">Video ID Finder</a><a href="youtube-channel-id-finder.html">Channel ID Finder</a><a href="youtube-playlist-information-extractor.html">Playlist Info Extractor</a></div>
+<div class="chips">
+<a href="https://huain12.github.io/youtube-tools/">YouTube Tools ↗</a>
+<a href="https://huain12.github.io/mp3-tools/">MP3 Tools ↗</a>
+<a href="https://huain12.github.io/mp4-tools/">MP4 Tools ↗</a>
+</div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><h4>VidScope</h4><p style="margin:0;font-size:.93rem">Free tools to inspect YouTube videos, channels and playlists, and to build clean embed code. We never download or convert videos — everything here uses YouTube's own public metadata and official player.</p></div>
+<div><h4>Tools</h4><ul><li><a href="youtube-video-information-extractor.html">YouTube Video Information Extractor</a></li><li><a href="youtube-video-id-finder.html">YouTube Video ID Finder</a></li><li><a href="youtube-channel-id-finder.html">YouTube Channel ID Finder</a></li><li><a href="youtube-playlist-information-extractor.html">YouTube Playlist Information Extractor</a></li><li><a href="youtube-embed-code-generator.html">YouTube Embed Code Generator</a></li></ul></div>
+<div><h4>More free tools</h4><ul>
+<li><a href="https://huain12.github.io/youtube-tools/">YouTube Tools</a></li>
+<li><a href="https://huain12.github.io/mp3-tools/">MP3 Tools</a></li>
+<li><a href="https://huain12.github.io/mp4-tools/">MP4 Tools</a></li>
+</ul></div>
+<div><h4>Site</h4><ul>
+<li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li>
+</ul></div>
+</div>
+<div class="fbottom"><span>© 2026 VidScope. Not affiliated with YouTube or Google.</span><span>YouTube is a trademark of Google LLC.</span></div>
+</div></footer>
+<script src="assets/tools.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/ads.js"></script>
+</body>
+</html>
